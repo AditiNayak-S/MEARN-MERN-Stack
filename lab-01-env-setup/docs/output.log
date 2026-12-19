@@ -1,0 +1,17 @@
+ Tool Versions 
+Node.js : v24.22.2
+NPM     : 11.19.1
+Git     : git version 2.56.0
+
+ Environment Script Output 
+ Environment Verification 
+┌─────────────┬─────────────────────────────────────────────────┐
+│ (index)     │ Values                                          │
+├─────────────┼─────────────────────────────────────────────────┤
+│ lab         │ 'CSE3018 - Lab 01: Environment Setup'           │
+│ nodeVersion │ 'v24.22.2'                                      │
+│ platform    │ 'linux (x64)'                                   │
+│ workingDir  │ '/workspaces/MEARN-MERN-Stack/lab-01-env-setup' │
+│ timestamp   │ '2026-12-19T05:41:23.351Z'                      │
+│ status      │ 'READY'                                         │
+└─────────────┴─────────────────────────────────────────────────┘
